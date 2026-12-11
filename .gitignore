@@ -13,7 +13,7 @@
 #
 #
 
-*.o
+libasm.a
 
 .*
 *.a
@@ -52,7 +52,6 @@
 *.rmeta
 *.rpm
 *.rsi
-*.s
 *.so
 *.so.dbg
 *.spdx.json
